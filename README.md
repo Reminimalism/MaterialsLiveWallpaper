@@ -24,6 +24,11 @@ A live wallpaper that renders materials and uses device's sensors to reflect lig
 
 See [Custom Materials](https://github.com/Reminimalism/MaterialsLiveWallpaperCustomMaterials) for samples and instructions on making your own custom materials.
 
+# Other live wallpapers:
+
+- [Particles Live Wallpaper](https://github.com/Reminimalism/ParticlesLiveWallpaper): Floating particles.
+- [Materials Live Wallpaper 2](https://github.com/Reminimalism/MaterialsLiveWallpaper2): Work in progress: A modern easier to use reiteration.
+
 # About the software design
 
 The code is not intended to be beautiful,
